@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CareDesk.Business/CareDesk.Business.csproj" />
+  <Project Path="CareDesk.DataAccess/CareDesk.DataAccess.csproj" />
+  <Project Path="CareDesk.Entities/CareDesk.Entities.csproj" />
+  <Project Path="CareDesk.WebUI/CareDesk.WebUI.csproj" />
+</Solution>
