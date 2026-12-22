@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Database/">
+    <File Path="01_CreateSchema.sql" />
+  </Folder>
   <Project Path="CareDesk.Business/CareDesk.Business.csproj" />
   <Project Path="CareDesk.DataAccess/CareDesk.DataAccess.csproj" />
   <Project Path="CareDesk.Entities/CareDesk.Entities.csproj" />
