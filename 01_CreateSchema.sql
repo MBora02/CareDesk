@@ -179,3 +179,10 @@ CREATE TABLE dbo.Prescriptions
     CONSTRAINT UQ_Prescriptions_AppointmentId UNIQUE (AppointmentId)
 );
 GO
+
+
+SELECT name AS TabloAdi FROM sys.tables ORDER BY name;
+
+SELECT name AS IndeksAdi, is_unique, filter_definition
+FROM sys.indexes
+WHERE name = 'UX_Appointments_Doctor_Date_Time';
