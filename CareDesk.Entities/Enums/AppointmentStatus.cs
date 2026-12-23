@@ -6,9 +6,9 @@ namespace CareDesk.Entities.Enums
 {
     public enum AppointmentStatus
     {
-        Scheduled=1,
-        InProgress=2,
-        Completed=3,
-        Cancelled=4
+        Scheduled = 1,
+        Completed = 2,
+        Cancelled = 3,
+        NoShow = 4
     }
 }
